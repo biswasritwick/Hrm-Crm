@@ -1,0 +1,13 @@
+.employe_card{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  & .employe_card_image{
+    width: 100px;
+    height: 100px;
+    max-width: 100px;
+    border-radius: 50%;
+    overflow: hidden;
+  }
+}
